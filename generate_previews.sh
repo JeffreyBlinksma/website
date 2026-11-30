@@ -43,7 +43,7 @@ for img in "$INPUT_DIR"/*.{webp,WEBP}; do
         # Skip if already exists
         [[ -f "$output" ]] && continue
 
-        magick "$img" \
+        convert "$img" \
             -resize "${width}x>" \
             -strip \
             -quality 75 \
