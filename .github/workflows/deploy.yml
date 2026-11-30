@@ -20,7 +20,7 @@ jobs:
       - name: Set up PHP
         uses: "shivammathur/setup-php@v2"
         with:
-          php-version: "latest"
+          php-version: "8.5"
       - name: Install dependencies through Composer
         uses: "ramsey/composer-install@v3"
       - name: "Deploy"
