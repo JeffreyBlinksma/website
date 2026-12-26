@@ -68,6 +68,11 @@
                                 echo $lng;
                             }
 
+                            unset($exif);
+                            unset($webp);
+                            unset($binary);
+                            unset($decoder);
+
                         } catch (\WoltLab\WebpExif\Exception\WebpExifException) {}
                         echo "</span>";
                         echo "</a>\n";
