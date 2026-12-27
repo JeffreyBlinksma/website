@@ -16,7 +16,7 @@
         <main>
             <h1>Scotland</h1>
             <a href="/photos/">← back to photos</a>
-            <div id="gallery" style="display: grid; grid-template-columns: 1fr 1fr 1fr;">
+            <div id="gallery">
                 <?php
                     require($_SERVER['DOCUMENT_ROOT'].'/vendor/autoload.php');
                     // this obviously needs to be done in a better, more proper way than this, but this should work for now.
