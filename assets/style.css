@@ -68,6 +68,9 @@ body {
     .half-left, .half-right {
         max-width: calc(50% - 0.5rem);
     }
+    #gallery {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
 }
 
 @media (45.75rem <= width < 61.3125rem)  {
@@ -137,6 +140,9 @@ body {
     }
     .half-left, .half-right {
         max-width: calc(50% - 0.5rem);
+    }
+    #gallery {
+        grid-template-columns: 1fr 1fr 1fr;
     }
 }
 
@@ -234,6 +240,9 @@ body {
     }
     .half-left, .half-right {
         max-width: 100%;
+    }
+    #gallery {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -370,6 +379,19 @@ abbr, .tooltip {
 
 #comments {
     clear: both;
+}
+
+#gallery {
+    display: grid;
+    align-items: center;
+    column-gap: 0.25rem;
+    row-gap: 0.25rem;
+    margin-top: 1rem;
+}
+
+#gallery a img {
+    width: 100%;
+    display: block;
 }
 
 /* I would like to replace the following with something that automatically iterates through this, but I don't know how yet. */
